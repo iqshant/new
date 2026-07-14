@@ -66,5 +66,6 @@ Currently, I'm focused on strengthening my skills in **Data Structures & Algorit
 * LinkedIn: https://www.linkedin.com/in/iqshantbawa
 * GitHub: https://github.com/iqshant
 * Email: iqshantbawa@gmail.com
+* Leetcode: https://leetcode.com/u/iqshantbawa/
 
 ---
